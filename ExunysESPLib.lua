@@ -37,7 +37,7 @@ if not Drawing or not Drawing.new or not Drawing.Fonts then
 	until Drawing and Drawing.new and type(Drawing.new) == "function" and Drawing.Fonts and type(Drawing.Fonts) == "table"
 end
 
-local ConfigLibrary = loadstring(readfile("ExunysConfigLib.lua"))
+local ConfigLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/XxxXLuaLover/airhub-backup/refs/heads/main/ExunysConfigLib.lua"))()
 
 local Vector2new, Vector3zero, CFramenew = Vector2.new, Vector3.zero, CFrame.new
 local Drawingnew, DrawingFonts = Drawing.new, Drawing.Fonts
